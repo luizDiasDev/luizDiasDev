@@ -43,7 +43,7 @@ Sistema de verificação de presença acadêmica em múltiplos fatores, desenvol
 
 **Tecnologias utilizadas:** Python · Django · PostgreSQL · Redis · PySide6 · InsightFace · Railway
 
-🔗 [validador_presenca](https://github.com/luizDiasDev/validador_presenca) — backend Django, painel web, PWA do aluno e executável da sala
+🔗 [Adsum](https://github.com/luizDiasDev/validador_presenca) — backend Django, painel web, PWA do aluno e executável da sala
 
 ---
 
